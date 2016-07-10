@@ -47,3 +47,9 @@ git log --graph --pretty=format:"%h %cd %s"
 ```
 git log --graph --pretty=format:"%H %cd %s"
 ```
+
+* 変更したファイルを表示
+```
+git log --name-status
+```
+
