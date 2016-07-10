@@ -37,3 +37,9 @@ git checkout -b branch_name origin/branch_name
 ```
 git checkout branch_name
 ```
+
+#指定したファイルのチェックアウト
+
+```
+git checkout コミット file_path
+```
