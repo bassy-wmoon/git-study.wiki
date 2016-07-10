@@ -1,4 +1,1 @@
-* よく使うGitコマンド
-* その他
-* あああ
-* いいい
+* [Qiita](http://qiita.com/takaaki4cards)
