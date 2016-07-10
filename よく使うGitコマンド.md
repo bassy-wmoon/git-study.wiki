@@ -60,12 +60,17 @@ git commit --allow-empty
 ```
 
 #プッシュ
-* 追跡中ブランチへのpush
+* 追跡中ブランチへのプッシュ
 ```
 git push
 ```
 
-* カレントブランチ名と追跡中ブランチ名が異なる場合のpush
+* カレントブランチ名と追跡中ブランチ名が異なる場合のプッシュ
 ```
-git push origin branch_name
+git push origin current_branch_name
+```
+
+* リモートのカレントブランチを追跡するようにさせつつプッシュ
+```
+git push -u origin current_branch_name
 ```
