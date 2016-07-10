@@ -53,3 +53,19 @@ git log --graph --pretty=format:"%H %cd %s"
 git log --name-status
 ```
 
+#コミット
+* ブランチを作った直後に初期コミット
+```
+git commit --allow-empty
+```
+
+#プッシュ
+* 追跡中ブランチへのpush
+```
+git push
+```
+
+* カレントブランチ名と追跡中ブランチ名が異なる場合のpush
+```
+git push origin branch_name
+```
