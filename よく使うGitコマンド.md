@@ -74,3 +74,14 @@ git push origin current_branch_name
 ```
 git push -u origin current_branch_name
 ```
+
+#ブランチの削除
+* 安全な削除
+```
+git branch -d branch_name
+```
+
+* 強制削除
+```
+git branch -D branch_name
+```
