@@ -43,3 +43,17 @@ git checkout branch_name
 ```
 git checkout コミット file_path
 ```
+
+#git logをツリー表示
+
+* コミットID省略版
+
+```
+git log --graph --pretty=format:"%h %cd %s"
+```
+
+* コミットID全表示版
+
+```
+git log --graph --pretty=format:"%H %cd %s"
+```
