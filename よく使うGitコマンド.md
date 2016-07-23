@@ -34,7 +34,7 @@ git checkout branch_name
 ```
 git checkout コミットID path
 ```
-pathにファイルのパスを指定すると、そのファイルだけチェックアウトできる。
+pathにファイルのパスを指定すると、そのファイルだけチェックアウトできる。  
 pathにディレクトリを指定するとそのディレクトリ配下のファイルを全てチェックアウトできる。
 
 #git logをツリー表示
@@ -84,4 +84,12 @@ git branch -d branch_name
 * 強制削除
 ```
 git branch -D branch_name
+```
+
+#マージ
+
+branch_nameのブランチをカレントブランチにマージする
+
+```
+git merge branch_name
 ```
